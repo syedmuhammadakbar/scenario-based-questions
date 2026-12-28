@@ -1,0 +1,5 @@
+Microchip binary sequence grid
+Scenario:
+you are configuring a memory matrix register what the matrix needs to display alternating index numerical configurations for automated testing sequences.
+question:
+create a pattern program that outputs a changing row grid structure using numbers instead of stars where each digit matches its current row index location.
