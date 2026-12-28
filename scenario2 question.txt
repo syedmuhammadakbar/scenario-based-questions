@@ -1,0 +1,2 @@
+Scenario:
+When a customer deposits money at a bank counter a function needs to update their original account balance directly in memory without returning a new copy.
